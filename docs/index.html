@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FIRe: Force-Informed Residual Policy for Contact-Rich Manipulation with Vision-Language-Action Models</title>
   <meta name="description" content="FIRe augments a frozen VLA with a force-aware residual RL policy, trained in simulation with only a sparse success reward and a task-agnostic force-aware reward, and improves real-robot contact-rich assembly by up to 90 percentage points.">
-  <meta name="author" content="Anonymous Authors">
+  <meta name="author" content="Bohyeong Pak, Hyunho Cho, Haeseong Lee, Sanghyun Kim">
   <meta property="og:type" content="article">
   <meta property="og:title" content="FIRe: Force-Informed Residual Policy for Contact-Rich Manipulation with Vision-Language-Action Models">
   <meta property="og:description" content="A force-aware residual policy corrects a frozen VLA at the control rate for contact-rich assembly.">
@@ -231,7 +231,7 @@
     <div class="hero-copy">
       <h1>FIRe</h1>
       <span class="full">Force-Informed Residual Policy<br>for Contact-Rich Manipulation<br>with Vision-Language-Action Models</span>
-      <p class="byline">Anonymous authors<span class="sep-dot"> &middot;</span> <br class="w">Submitted to IEEE Robotics and Automation Letters (RA-L), 2026</p>
+      <p class="byline">Bohyeong Pak*, Hyunho Cho*, Haeseong Lee&dagger;, Sanghyun Kim&dagger;<span class="sep-dot"> &middot;</span> <br class="w">Accepted to IEEE Robotics and Automation Letters (RA-L)</p>
       <p class="lead">A frozen, fine-tuned VLA plans long-horizon action chunks, <br class="w">and a force-aware residual policy trained in simulation <br class="w">corrects every action at the control rate, <br class="w">with no task-specific dense reward.</p>
       <div class="actions">
         <a class="btn btn--primary" href="#video">
@@ -242,7 +242,10 @@
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 4 1.5 8l4 4M10.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           Code
         </a>
-        <span class="btn" aria-disabled="true">Paper (coming soon)</span>
+        <a class="btn" href="paper.pdf" target="_blank" rel="noopener noreferrer" aria-label="Paper (PDF)">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9.5H4z M9.5 1.5V5H13 M6 8.5h5M6 11h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          Paper
+        </a>
       </div>
       <p class="hero-cap"><b>Background: extra demo, not in the paper.</b> <br class="w">Zero-shot on an unseen object: the robot inserts a DC barrel plug, <br class="w">and the bulb lights up only when the plug is fully seated. <br class="w">The VLA was fine-tuned on demonstrations of this task; <br class="w">the FIRe residual, trained in simulation for Peg Insert, <br class="w">never saw this object and runs without retraining.</p>
     </div>
@@ -658,7 +661,7 @@
 </main>
 
 <footer>
-  <div class="wrap">Anonymous project page for review. Layout adapted from the Academic Project Page Template.</div>
+  <div class="wrap">Layout adapted from the Academic Project Page Template.</div>
 </footer>
 
 <script>
