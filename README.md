@@ -1,12 +1,18 @@
 # FIRe — Force-Informed Residual Policy
 
+**FIRe: Force-Informed Residual Policy for Contact-Rich Manipulation with Vision-Language-Action Models**<br>
+Bohyeong Pak<sup>\*</sup>, Hyunho Cho<sup>\*</sup>, Haeseong Lee<sup>†</sup>, Sanghyun Kim<sup>†</sup><br>
+*Accepted to IEEE Robotics and Automation Letters (RA-L)*
+
+<sup>\*</sup> Co-first authors (equal contribution) · <sup>†</sup> Co-corresponding authors
+
+**Project page:** https://rcilab.khu.ac.kr/FIRe/ · **Paper:** [PDF](https://rcilab.khu.ac.kr/FIRe/paper.pdf)
+
 FIRe improves a **Vision-Language-Action (VLA)** model at **contact-rich robotic assembly**
 (peg insertion, gear meshing, nut threading) by adding a **force-aware residual RL policy** on top of
 it. The VLA plans long-horizon action chunks from vision and language. The residual policy observes
 contact force at every control step and adds a bounded correction to each action. It is trained in
 simulation and runs zero-shot on a real Franka FR3.
-
-**Project page:** https://anonymous.4open.science/w/FIRe-3E69/
 
 ![Overview of FIRe](docs/static/images/figure2.png)
 
@@ -133,4 +139,5 @@ the number of environment steps (default 1200).
 ---
 
 Based on the paper *"FIRe: Force-Informed Residual Policy for Contact-Rich Manipulation with
-Vision-Language-Action Models"* (submitted to IEEE RA-L, 2026).
+Vision-Language-Action Models"* by Bohyeong Pak\*, Hyunho Cho\*, Haeseong Lee†, and Sanghyun Kim†
+(accepted to IEEE Robotics and Automation Letters).

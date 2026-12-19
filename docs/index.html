@@ -97,6 +97,9 @@
     .hero h1 { font-size: clamp(3rem, 5.6vw, 4.8rem); font-weight: 800; letter-spacing: -0.045em; line-height: .95; }
     .hero .full { display: block; margin-top: 18px; font-size: clamp(1.1rem, 1.8vw, 1.42rem); font-weight: 560; letter-spacing: -0.018em; line-height: 1.28; color: #eceef2; max-width: none; }
     .byline { margin: 22px 0 0; color: #bfc5cf; font-size: .98rem; }
+    .byline .authors { color: #eceef2; font-weight: 500; }
+    .byline sup, .byline-note sup { font-size: .72em; line-height: 0; margin-left: 1px; }
+    .byline-note { margin: 4px 0 0; color: #9aa1ad; font-size: .84rem; }
     .lead { margin: 20px 0 0; font-size: 1.1rem; line-height: 1.6; color: #dfe3ea; }
     .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
     .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 8px; border: 1.5px solid rgba(255,255,255,.85); color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; background: transparent; }
@@ -231,14 +234,15 @@
     <div class="hero-copy">
       <h1>FIRe</h1>
       <span class="full">Force-Informed Residual Policy<br>for Contact-Rich Manipulation<br>with Vision-Language-Action Models</span>
-      <p class="byline">Bohyeong Pak*, Hyunho Cho*, Haeseong Lee&dagger;, Sanghyun Kim&dagger;<span class="sep-dot"> &middot;</span> <br class="w">Accepted to IEEE Robotics and Automation Letters (RA-L)</p>
+      <p class="byline"><span class="authors">Bohyeong Pak<sup>*</sup>, Hyunho Cho<sup>*</sup>, Haeseong Lee<sup>&dagger;</sup>, Sanghyun Kim<sup>&dagger;</sup></span><span class="sep-dot"> &middot;</span> <br class="w">Accepted to IEEE Robotics and Automation Letters (RA-L)</p>
+      <p class="byline-note"><sup>*</sup>Co-first authors (equal contribution) &nbsp;&middot;&nbsp; <sup>&dagger;</sup>Co-corresponding authors</p>
       <p class="lead">A frozen, fine-tuned VLA plans long-horizon action chunks, <br class="w">and a force-aware residual policy trained in simulation <br class="w">corrects every action at the control rate, <br class="w">with no task-specific dense reward.</p>
       <div class="actions">
         <a class="btn btn--primary" href="#video">
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>
           Watch video
         </a>
-        <a class="btn" href="https://anonymous.4open.science/r/FIRe-3E69/" target="_blank" rel="noopener noreferrer">
+        <a class="btn" href="https://github.com/RCILab/FIRe" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 4 1.5 8l4 4M10.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           Code
         </a>
